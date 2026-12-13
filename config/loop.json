@@ -17,7 +17,7 @@
     { "time": "20:00", "command": "/run_a" },
     { "time": "02:00", "command": "/run_a" },
     { "time": "08:00", "command": "/run_a" },
-    { "time": "00:00", "command": "/run_b" },
+    { "time": "12:00", "command": "/run_b" },
     { "time": "01:00", "command": "/run_c" },
     { "time": "11:00", "command": "/run_c" },
     { "time": "21:00", "command": "/run_gv" },
