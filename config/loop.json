@@ -22,7 +22,7 @@
     { "time": "11:00", "command": "/run_c" },
     { "time": "21:00", "command": "/run_gv" },
     { "time": "22:00", "command": "/run_w" },
-    { "time": "23:00", "command": "/run_aw" }
+    { "time": "23:00", "command": "/run_aw1" }
   ],
   "reserved_commands": [
     "start",
